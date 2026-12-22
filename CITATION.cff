@@ -26,7 +26,8 @@ preferred-citation:
     - family-names: Liu
       given-names: Zhouding
   year: 2026
-  version: "v2"
+  institution:
+    name: Zenodo
   publisher:
     name: Zenodo
   doi: "10.5281/zenodo.25543974"
