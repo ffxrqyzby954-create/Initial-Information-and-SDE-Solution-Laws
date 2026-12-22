@@ -1,9 +1,9 @@
 # Initial information and the laws of solutions to stochastic differential equations
 
-**Zhouding Liu · 2026**  
+**Zhouding Liu · Working paper · Zenodo v2 · 2026**  
 [Read the paper (PDF, 70 pages)](./Initial_Information.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25543974)
 
-A fair coin toss and the same toss reversed whenever a Brownian motion is positive at a fixed time have the same joint law with the Brownian path. Yet they give two different ways to write that law as a mixture of extreme laws. What changes if the outcome must already be known at every positive time, however small?
+At a fixed time, one observer reports the outcome of an independent fair coin toss. A second observer reports the same outcome if a Brownian motion is positive at that time and reverses it otherwise. Even someone who sees the entire Brownian path cannot tell which rule was used. The two rules give the same joint law but different decompositions into extreme laws. What changes if the outcome must already be known at every positive time, however small?
 
 The paper studies this question through the **initial germ**, the information available at every strictly positive time. It also asks which compact families of joint laws of a Brownian motion and a solution of a stochastic differential equation (SDE) can arise when one keeps track of which solutions are strong.
 
